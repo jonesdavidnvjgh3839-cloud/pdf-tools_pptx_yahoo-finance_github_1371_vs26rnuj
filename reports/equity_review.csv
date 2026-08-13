@@ -1,0 +1,9 @@
+ticker,company,sector,current_price,trailing_pe,revenue_growth,analyst_recommendation,classification
+GOOGL,Alphabet Inc.,Communication Services,345.94,17.357752,0.242,strong_buy,BUY
+JPM,JPMorgan Chase & Co.,Financials,363.67,15.581406,0.304,buy,BUY
+AAPL,Apple Inc.,Technology,304.435,35.23669,0.164,buy,HOLD
+MSFT,Microsoft Corporation,Technology,498.745,27.754314,0.177,strong_buy,BUY
+NVDA,NVIDIA Corporation,Technology,225.515,34.58896,0.852,strong_buy,BUY
+WMT,Walmart Inc.,Consumer Staples,115.57,39.714775,0.073,buy,SELL
+AVGO,Broadcom Inc.,Technology,422.45,70.52588,0.479,strong_buy,HOLD
+TSLA,Tesla Inc.,Consumer Discretionary,332.675,316.8286,0.255,buy,SELL
